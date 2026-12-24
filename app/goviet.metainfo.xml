@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+ <id>io.github.letantai2099.GoViet</id>
+ <name>Gõ Việt</name>
+ <summary>Compose Vietnamese text with Telex</summary>
+ <summary xml:lang="vi">Soạn tiếng Việt bằng kiểu gõ Telex</summary>
+ <metadata_license>CC0-1.0</metadata_license>
+ <project_license>LicenseRef-proprietary</project_license>
+ <developer id="io.github.letantai2099"><name>letantai2099</name></developer>
+ <description>
+  <p>Type Vietnamese accents using a standard keyboard. Switch Telex on or off with Ctrl+Space and copy the text into your chat or document. This edition only converts text inside its own window.</p>
+  <p xml:lang="vi">Gõ tiếng Việt có dấu bằng bàn phím thông thường. Nhấn Ctrl+Space để bật hoặc tắt Telex, rồi sao chép nội dung sang ô chat hoặc tài liệu. Bản này chỉ chuyển đổi chữ trong cửa sổ Gõ Việt.</p>
+ </description>
+ <launchable type="desktop-id">io.github.letantai2099.GoViet.desktop</launchable>
+ <url type="homepage">https://github.com/letantai2099/GoViet</url>
+ <url type="bugtracker">https://github.com/letantai2099/GoViet/issues</url>
+ <screenshots><screenshot type="default"><caption>Telex editor and typing guide</caption><image>https://raw.githubusercontent.com/letantai2099/GoViet/v0.1.0/app/goviet.png</image></screenshot></screenshots>
+ <content_rating type="oars-1.1"/>
+ <releases><release version="0.1.0" date="2026-12-24"><description><p>First preview with Telex typing and clipboard support.</p></description></release></releases>
+</component>

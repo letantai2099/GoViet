@@ -1,0 +1,8 @@
+#!/bin/bash
+set -e
+cd "$(dirname "$0")"
+if ! ibus list-engine >/dev/null 2>&1; then
+  ibus-daemon -dx
+  sleep 1
+fi
+PYTHONPATH="$PWD/../app" exec /usr/bin/python3 direct.py

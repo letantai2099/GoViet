@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Gõ Việt
+Comment=Compose Vietnamese text using Telex
+Comment[vi]=Soạn tiếng Việt bằng kiểu gõ Telex
+Exec=goviet
+Icon=io.github.letantai2099.GoViet
+Categories=Utility;TextEditor;
+Terminal=false
